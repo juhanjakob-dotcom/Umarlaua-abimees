@@ -40,7 +40,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 0.85rem clamp(1rem, 4vw, 2.5rem);
+      padding: 2rem clamp(1rem, 4vw, 2.5rem);
       background: rgba(250, 247, 242, 0.95);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
@@ -56,6 +56,16 @@
       letter-spacing: 0.01em;
       white-space: nowrap;
     }
+    .logo {
+  position: absolute;
+  right: clamp(1rem, 3vw, 2.5rem);
+  font-family: 'Lora', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--rust);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
     .nav-links {
       display: flex;
       align-items: center;
@@ -204,10 +214,10 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 1.15rem 1rem;
-      font-size: 0.8rem;
+      font-size: 1rem;
       font-weight: 500;
       color: var(--text-mid);
-      text-align: center;
+      text-align:center;
       letter-spacing: 0.05em;
       text-transform: uppercase;
       line-height: 1.5;
@@ -483,6 +493,7 @@
     @media (max-width: 900px) {
       .nav { flex-direction: column; gap: 0.65rem; }
       .nav-logo { position: static; }
+      .logo { position: static; }
       .features { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 700px) {
@@ -517,6 +528,7 @@
     <button class="nav-link"        data-target="tugi"     onclick="showView('tugi')">Tugispetsialistile</button>
     <button class="nav-link"        data-target="allikad"  onclick="showView('allikad')">Kasutatud allikad</button>
   </div>
+  <span class="logo"><img src="logo.svg"  height="65"></span>
 </div>
 
 <!-- ═══ HOME VIEW ═══ -->
@@ -586,7 +598,7 @@
 <!-- ═══ ÕPETAJA VIEW ═══ -->
 <div class="view" id="view-opetaja">
   <div class="inner">
-    <p class="inner-title">Tere armas õpetaja!</p>
+    <p class="inner-title">Tere, armas õpetaja!</p>
     <p class="inner-sub">Siit leiad materjalid, mis aitavad sul ümarlauaks rahulikult ja teadlikult valmistuda.</p>
 
     <div class="section">
@@ -599,8 +611,8 @@
         </div>
         <div>
           <p class="col-label">Mõtle</p>
-          <div class="tag">Mis on peamised murekohad</div>
-          <div class="tag">Mis töötab hästi</div>
+          <div class="tag">Mis on peamised murekohad?</div>
+          <div class="tag">Mis töötab hästi?</div>
         </div>
         <div>
           <p class="col-label">Pane kirja</p>
@@ -678,7 +690,7 @@
 <!-- ═══ TUGI VIEW ═══ -->
 <div class="view" id="view-tugi">
   <div class="inner">
-    <p class="inner-title">Tere armas tugispetsialist!</p>
+    <p class="inner-title">Tere, armas tugispetsialist!</p>
     <p class="inner-sub">Siit leiad materjalid, mis aitavad sul ümarlauaks teadlikult ja süsteemselt valmistuda.</p>
 
     <div class="section">
@@ -703,7 +715,7 @@
           <div class="tag">Eesmärgid kohtumiseks</div>
         </div>
       </div>
-      <a class="dl-btn" href="Analüüsileht-enne-ümarlauda-tugispetsialistile-1 (1).pdf" target="_blank" rel="noopener noreferrer">↓ Ava materjal</a>
+      <a class="dl-btn" href="Analüüsileht-enne-ümarlauda-tugispetsialistile-uus.pdf" target="_blank" rel="noopener noreferrer">↓ Ava materjal</a>
     </div>
 
     <div class="section">
@@ -781,7 +793,7 @@
     <div class="section">
       <div class="credit-card">
         <p><strong>Antud lehekülg ning materjalid on loodud Tallinna Ülikooli ELU aine raames.</strong></p>
-        <p><strong>Autorid:</strong> Anette-Marielle Saarne, Eliise Fedorov, Greete Toop, Liina Merihein, Polina Ignatjevskaja, Sille Nagel, Cäthy Alev, Deelia Kuusnõmm, Egeli Lopp, Hele-liis Lensin, Kerli võrk, Laura-Lysete Artel.</p>
+        <p><strong>Autorid:</strong> Anette-Marielle Saarne, Eliise Fedorov, Greete Toop, Liina Merihein, Polina Ignatjevskaja, Sille Nagel, Cäthy Alev, Deelia Kuusnõmm, Egeli Lopp, Hele-liis Lensin, Kerli Võrk, Laura-Lysete Artel.</p>
       </div>
     </div>
 
